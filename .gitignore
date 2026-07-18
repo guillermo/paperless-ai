@@ -1,0 +1,19 @@
+# OS files
+.DS_Store
+
+# Environment files
+.env
+.env.*
+!.env.example
+mise.toml
+mise.local.toml
+
+# Dependencies and build output
+node_modules/
+dist/
+build/
+__pycache__/
+*.py[cod]
+bin/
+petra-audit.jsonl
+petra-model-*.log

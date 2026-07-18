@@ -1,0 +1,9 @@
+Schema: {{.Schema}}
+Document ID: {{.Document.ID}}
+Current title: {{.Document.Title}}
+Current date: {{.Document.Created}}
+Filename: {{.Document.OriginalFileName}}
+Allowed correspondents: {{join .Document.CorrespondentNames ", "}}
+Allowed document types: {{join .Document.DocumentTypeNames ", "}}
+OCR text:
+{{.Content}}
